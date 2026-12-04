@@ -17,7 +17,6 @@ Struktur folder proyek yang digunakan:
 klasifikasi-batik/
 │
 ├── Eksperimen_Baruu.ipynb
-├── README.md
 │
 ├── datasets/
 │   ├── Ceplok/
